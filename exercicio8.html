@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Exercício 8 </h2>
+    <div id="variavel"></div>
+
+    <script>
+        let num = Number(prompt("Digite um número para ver a tabuada: "))
+
+        for (let i = 1; i <= 10; i++) {
+            let resultado = num * i
+            document.getElementById('variavel').innerHTML += `${num} x ${i} = ${resultado} <br>`
+        }
+    </script>
+</body>
+</html>
